@@ -13,6 +13,7 @@ user:
     authentication/del
     authentication/find
     service/register
+    service/login
 
 
 order:
