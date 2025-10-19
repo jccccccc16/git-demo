@@ -17,3 +17,5 @@ user:
 ​    admin/add
 
 ​    admin/add fix
+
+​    admin/order
