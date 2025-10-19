@@ -9,6 +9,9 @@ add 3 function
 basic system
 
 user:
-    authentication/add
-    authentication/del
-    authentication/find
+
+​    authentication/add
+​    authentication/del
+​    authentication/find
+
+​    admin/add
