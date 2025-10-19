@@ -15,3 +15,5 @@ user:
 ​    authentication/find
 
 ​    admin/add
+
+​    admin/add fix
