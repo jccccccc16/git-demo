@@ -12,3 +12,7 @@ user:
     authentication/add
     authentication/del
     authentication/find
+
+role：
+
+- role/add
